@@ -86,7 +86,9 @@ p{margin:0}
 .hero-grid{display:grid;gap:28px;margin-top:8px}
 @media(min-width:860px){
   .hero{padding:52px 40px 54px;margin:0 -40px}
-  .hero-grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:40px}
+  .hero-grid{grid-template-columns:1.1fr .9fr;align-items:start;gap:28px 48px}
+  .hero-grid .lead-form{grid-column:2;grid-row:1 / span 2;align-self:center;justify-self:end;margin-top:0;width:100%;max-width:440px;padding:26px}
+  .hero-grid .cover{grid-column:1;justify-self:start}
   .wrap{padding:0 40px 64px}
 }
 .cover{
@@ -110,7 +112,7 @@ p{margin:0}
 }
 .btn:active{transform:scale(.98)}
 .lead-form{
-  margin-top:24px;max-width:520px;background:#FDF9F3;color:#1E2A4A;
+  margin-top:0;max-width:520px;background:#FDF9F3;color:#1E2A4A;
   border-radius:20px;padding:20px;box-shadow:0 20px 44px rgba(0,0,0,.22);
 }
 .lead-form h2{font-size:1.25rem}
@@ -172,6 +174,7 @@ footer a{font-weight:700;text-underline-offset:3px}
           <span class="badge"><i></i> Checklist gratuito</span>
           <h1>Madrugada sem <em>desespero</em></h1>
           <p class="lead">Acordou de novo, e agora? Saiba o que fazer antes de pegar o bebê no colo.</p>
+        </div>
           <form class="lead-form" id="lead-form" novalidate>
             <h2>Receba o checklist agora</h2>
             <p class="sub">Preencha e baixe na próxima tela. É grátis.</p>
@@ -195,7 +198,6 @@ footer a{font-weight:700;text-underline-offset:3px}
             <p class="form-status" id="f-status" role="alert"></p>
             <p class="form-note">Seus dados estão seguros comigo. Não compartilho com ninguém.</p>
           </form>
-        </div>
         <div class="cover" aria-label="Capa do checklist Madrugada sem desespero">
           <small>Checklist gratuito para usar por 15 noites</small>
           <h2>Madrugada sem desespero</h2>
